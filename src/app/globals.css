@@ -1,0 +1,271 @@
+@import "tailwindcss";
+
+:root {
+  --comic-paper: #fff8e7;
+  --comic-ink: #111111;
+  --comic-yellow: #ffe135;
+  --comic-red: #ff2e4c;
+  --comic-cyan: #00c2ff;
+  --comic-magenta: #ff4dc4;
+  --comic-green: #22d36b;
+  --comic-white: #ffffff;
+}
+
+html {
+  background-color: var(--comic-paper);
+  color: var(--comic-ink);
+  font-family: var(--font-noto-tc), "PingFang TC", "Microsoft JhengHei", sans-serif;
+}
+
+body {
+  min-height: 100dvh;
+  background-color: var(--comic-paper);
+  background-image:
+    radial-gradient(rgba(17, 17, 17, 0.085) 1.25px, transparent 1.25px),
+    radial-gradient(rgba(255, 46, 76, 0.05) 1px, transparent 1px);
+  background-size: 16px 16px, 32px 32px;
+  background-position: 0 0, 8px 8px;
+}
+
+.font-comic-display {
+  font-family: var(--font-bangers), var(--font-noto-tc), sans-serif;
+  letter-spacing: 0.04em;
+}
+
+/* Comic ink frames & shadows */
+.comic-box {
+  border: 3.5px solid var(--comic-ink);
+  box-shadow: 5px 5px 0 var(--comic-ink);
+  background-color: var(--comic-white);
+}
+
+.comic-box-lg {
+  border: 4px solid var(--comic-ink);
+  box-shadow: 8px 8px 0 var(--comic-ink);
+  background-color: var(--comic-white);
+}
+
+.comic-btn {
+  border: 3px solid var(--comic-ink);
+  box-shadow: 4px 4px 0 var(--comic-ink);
+  transition: transform 120ms ease, box-shadow 120ms ease, background-color 120ms ease;
+  cursor: pointer;
+}
+
+.comic-btn:hover {
+  transform: translate(-2px, -2px);
+  box-shadow: 6px 6px 0 var(--comic-ink);
+}
+
+.comic-btn:active {
+  transform: translate(2px, 2px);
+  box-shadow: 1px 1px 0 var(--comic-ink);
+}
+
+.comic-card {
+  border: 3.5px solid var(--comic-ink);
+  box-shadow: 6px 6px 0 var(--comic-ink);
+  transition: transform 150ms cubic-bezier(0.2, 0.8, 0.2, 1), box-shadow 150ms ease;
+}
+
+.comic-card:hover {
+  transform: translate(-3px, -3px);
+  box-shadow: 9px 9px 0 var(--comic-ink);
+}
+
+/* Ben-Day halftone dot surfaces */
+.halftone-yellow {
+  background-color: var(--comic-yellow);
+  background-image: radial-gradient(rgba(17, 17, 17, 0.14) 1.5px, transparent 1.5px);
+  background-size: 9px 9px;
+}
+
+.halftone-red {
+  background-color: var(--comic-red);
+  background-image: radial-gradient(rgba(17, 17, 17, 0.18) 1.5px, transparent 1.5px);
+  background-size: 9px 9px;
+}
+
+.halftone-cyan {
+  background-color: var(--comic-cyan);
+  background-image: radial-gradient(rgba(17, 17, 17, 0.15) 1.5px, transparent 1.5px);
+  background-size: 9px 9px;
+}
+
+.halftone-magenta {
+  background-color: var(--comic-magenta);
+  background-image: radial-gradient(rgba(17, 17, 17, 0.15) 1.5px, transparent 1.5px);
+  background-size: 9px 9px;
+}
+
+/* Comic starburst badge */
+.comic-starburst {
+  clip-path: polygon(
+    50% 0%,
+    61% 18%,
+    82% 8%,
+    78% 30%,
+    100% 36%,
+    83% 52%,
+    97% 72%,
+    75% 74%,
+    78% 96%,
+    56% 84%,
+    44% 100%,
+    36% 80%,
+    14% 90%,
+    22% 68%,
+    2% 58%,
+    20% 44%,
+    7% 23%,
+    29% 27%,
+    32% 5%
+  );
+}
+
+/* Comic narration caption box */
+.comic-narration {
+  background: var(--comic-yellow);
+  border: 3px solid var(--comic-ink);
+  box-shadow: 3px 3px 0 var(--comic-ink);
+}
+
+/* Comic speech bubble tails */
+.speech-bubble-left {
+  position: relative;
+  border: 3px solid var(--comic-ink);
+  box-shadow: 4px 4px 0 var(--comic-ink);
+}
+
+.speech-bubble-left::after {
+  content: "";
+  position: absolute;
+  bottom: -14px;
+  left: 20px;
+  width: 0;
+  height: 0;
+  border-style: solid;
+  border-width: 14px 14px 0 0;
+  border-color: var(--comic-ink) transparent transparent transparent;
+}
+
+.speech-bubble-left::before {
+  content: "";
+  position: absolute;
+  bottom: -9px;
+  left: 23px;
+  z-index: 1;
+  width: 0;
+  height: 0;
+  border-style: solid;
+  border-width: 10px 10px 0 0;
+  border-color: var(--comic-white) transparent transparent transparent;
+}
+
+.speech-bubble-right {
+  position: relative;
+  border: 3px solid var(--comic-ink);
+  box-shadow: 4px 4px 0 var(--comic-ink);
+}
+
+.speech-bubble-right::after {
+  content: "";
+  position: absolute;
+  bottom: -14px;
+  right: 20px;
+  width: 0;
+  height: 0;
+  border-style: solid;
+  border-width: 14px 0 0 14px;
+  border-color: var(--comic-ink) transparent transparent transparent;
+}
+
+.speech-bubble-right::before {
+  content: "";
+  position: absolute;
+  bottom: -9px;
+  right: 23px;
+  z-index: 1;
+  width: 0;
+  height: 0;
+  border-style: solid;
+  border-width: 10px 0 0 10px;
+  border-color: var(--comic-yellow) transparent transparent transparent;
+}
+
+/* Native <dialog> modal rules (Modern Web Guidance) */
+dialog.comic-dialog {
+  margin: auto;
+  padding: 0;
+  max-width: min(96vw, 1020px);
+  max-height: min(92dvh, 880px);
+  width: 100%;
+  background: transparent;
+  border: none;
+  color: var(--comic-ink);
+}
+
+dialog.comic-dialog-narrow {
+  max-width: min(96vw, 720px);
+}
+
+dialog:modal {
+  overscroll-behavior: contain;
+}
+
+dialog::backdrop {
+  background-color: rgba(17, 17, 17, 0.72);
+  background-image: radial-gradient(rgba(255, 225, 53, 0.14) 1.5px, transparent 1.5px);
+  background-size: 12px 12px;
+  backdrop-filter: blur(2px);
+  overflow: hidden;
+  overscroll-behavior: contain;
+}
+
+/* Accessible post-interaction form validation (:user-invalid / :user-valid) */
+.comic-field-input {
+  border: 3px solid var(--comic-ink);
+  background-color: var(--comic-white);
+  transition: box-shadow 120ms ease, background-color 120ms ease, border-color 120ms ease;
+}
+
+.comic-field-input:focus {
+  outline: none;
+  box-shadow: 4px 4px 0 var(--comic-cyan);
+}
+
+.comic-field-input:is(:user-invalid, .user-invalid-fallback) {
+  border-color: #d91c38;
+  background-color: #fff0f2;
+  box-shadow: 4px 4px 0 #d91c38;
+}
+
+.comic-field-input:is(:user-valid, .user-valid-fallback) {
+  border-color: #128a43;
+}
+
+.comic-error-msg {
+  display: none;
+  color: #c6132f;
+  font-size: 0.85rem;
+  font-weight: 700;
+  margin-top: 0.35rem;
+}
+
+.comic-field-input:is(:user-invalid, .user-invalid-fallback) + .comic-error-msg {
+  display: flex;
+  align-items: center;
+  gap: 0.35rem;
+}
+
+.visually-hidden:where(:not(:focus-within, :active)) {
+  position: absolute !important;
+  clip-path: inset(50%) !important;
+  overflow: hidden !important;
+  width: 1px !important;
+  height: 1px !important;
+  margin: -1px !important;
+  padding: 0 !important;
+  border: 0 !important;
+  white-space: nowrap !important;
+}
