@@ -155,6 +155,11 @@ export function MemeStandalonePage({
             <h1 className="text-3xl font-black text-[#111111] sm:text-4xl">
               {meme.title}
             </h1>
+            {meme.originalName && (
+              <span className="border-2 border-[#111111] bg-[#00C2FF] px-2.5 py-0.5 font-comic-display text-base tracking-wider text-[#111111]">
+                {meme.originalName}
+              </span>
+            )}
             <span className="border-2 border-[#111111] bg-[#FFE135] px-2.5 py-0.5 text-xs font-black">
               {meme.category}
             </span>

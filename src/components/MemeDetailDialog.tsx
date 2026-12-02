@@ -141,6 +141,11 @@ export function MemeDetailDialog({
               >
                 {meme.title}
               </h1>
+              {meme.originalName && (
+                <span className="border-2 border-[#111111] bg-[#00C2FF] px-2 py-0.5 font-comic-display text-sm tracking-wider text-[#111111]">
+                  {meme.originalName}
+                </span>
+              )}
               <span className="border-2 border-[#111111] bg-white px-2 py-0.5 text-xs font-black">
                 {meme.category}
               </span>

@@ -111,6 +111,7 @@ export function MemeEncyclopediaApp({
       if (q) {
         const haystack = [
           m.title,
+          m.originalName ?? "",
           m.caption,
           m.subtitle ?? "",
           m.oneLiner,

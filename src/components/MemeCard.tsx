@@ -113,15 +113,22 @@ export function MemeCard({
       <div className="flex flex-1 flex-col justify-between p-3.5">
         <div>
           <div className="flex items-start justify-between gap-2">
-            <h2 className="text-lg font-black leading-snug text-[#111111]">
-              <button
-                type="button"
-                onClick={() => onSelect(meme)}
-                className="cursor-pointer text-left hover:underline decoration-3 underline-offset-4"
-              >
-                {meme.title}
-              </button>
-            </h2>
+            <div className="min-w-0">
+              <h2 className="text-lg font-black leading-snug text-[#111111]">
+                <button
+                  type="button"
+                  onClick={() => onSelect(meme)}
+                  className="cursor-pointer text-left hover:underline decoration-3 underline-offset-4"
+                >
+                  {meme.title}
+                </button>
+              </h2>
+              {meme.originalName && (
+                <p className="mt-0.5 truncate font-comic-display text-xs tracking-wider text-[#FF2E4C]">
+                  {meme.originalName}
+                </p>
+              )}
+            </div>
             <span
               className="inline-flex shrink-0 items-center gap-1 border-2 border-[#111111] bg-[#FFF8E7] px-1.5 py-0.5 text-xs font-black"
               title="網友票選超有梗次數"
