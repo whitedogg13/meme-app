@@ -10,6 +10,38 @@ import type { MemeEntry } from "@/types/meme";
  */
 export const MEMES: MemeEntry[] = [
   {
+    id: "popcat",
+    issueNumber: "#025",
+    title: "Popcat（啵啵貓）",
+    originalName: "Popcat / Oatmeal",
+    caption: "啵啵啵啵啵！點擊手速拼世界金牌 🥇🐱",
+    subtitle: "原本只是對著蟲子張嘴的胖貓，卻讓全台灣網友瘋狂連點奪下世界第一",
+    imageUrl: "/memes/popcat.jpg",
+    sfxBadge: "啵啵啵!",
+    accentColor: "red",
+    category: "迷因貓狗",
+    era: "經典永流傳",
+    origin: "原圖主角是名叫 Oatmeal（燕麥片）的貓咪，飼主拍下牠對著蟲子嘴巴一開一合的逗趣片段並做成 GIF，經 Reddit 網友加上「Pop」音效後成為經典迷因。2021 年 8 月英國大學生將其做成網頁點擊遊戲（popcat.click），竟意外引爆「平民奧運」，台灣網友於 8 月 12 日晚間以突破 54 億次點擊數逆轉芬蘭登頂世界第一。",
+    oneLiner: "明明只是一張貓咪嘴巴開合的廢到笑動畫，卻激發出台灣人最強大的團結連點勝負欲。",
+    explanation:
+      "Popcat 原本只是歐美網路上「嘴巴張成 O 字型、發出啵啵聲」的搞笑貓咪迷因，但在台灣社群文化裡卻多了一層熱血傳奇色彩：2021 年東京奧運剛落幕，台灣網友在 PTT、Dcard 與實況圈號召下湧入 popcat.click 網頁版狂點，甚至動員親朋好友邊追劇邊刷手速，硬是在 8 月 12 日超車長期霸榜的芬蘭奪下金牌。如今除了拿來回味當年那場「手指抽筋的國家榮耀」，台灣網友也常用牠張大嘴「啵」的蠢萌反差，搭配各種無厘頭驚呼、敲碗催更或刷存在感。",
+    usageScenarios: [
+      "看到有人在群組喊「快來幫忙投票／搶優惠／撐場」，準備啟動單身二十年手速的時候。",
+      "在聊天室刷一排無厘頭節奏感，表達「我現在好興奮／嘴巴合不攏」的吃瓜心情。",
+      "跟朋友聊起台灣網路史最熱血奇蹟（例如 2021 年全民熬夜幫啵啵貓搶金牌）時拿來朝聖。",
+    ],
+    exampleDialogue: {
+      speakerA: "欸搶票倒數十秒了，你手指準備好了沒？這場不能輸喔！",
+      speakerB: "［貼出此圖］放心，當年我可是幫台灣把 Popcat 點到世界第一的男人。",
+    },
+    tags: ["Popcat", "啵啵貓", "Oatmeal", "迷因貓狗", "世界第一", "手速", "點擊大戰", "經典永流傳"],
+    relatedIds: ["ha-cat", "cat-eat-a-bite", "woman-yelling-at-a-cat"],
+    votes: { stillFunny: 448, outdated: 19 },
+    copies: 1480,
+    createdAt: "2026-12-05T09:04:00+08:00",
+    authorCredit: "梗王大百科編輯部每日整理",
+  },
+  {
     id: "woman-yelling-at-a-cat",
     issueNumber: "#024",
     title: "對貓吼叫的女人（餐桌白貓）",
