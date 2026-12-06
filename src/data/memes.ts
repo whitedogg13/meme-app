@@ -10,6 +10,38 @@ import type { MemeEntry } from "@/types/meme";
  */
 export const MEMES: MemeEntry[] = [
   {
+    id: "black-cat-balloon-escape",
+    issueNumber: "#027",
+    title: "黑貓氣球飛走（急件先飛）",
+    caption: "抱歉先走一步，黑貓急件起飛啦 🐈‍⬛📦💨",
+    subtitle: "高雄大氣球遊行強風助攻，抱著包裹升空的黑貓直接演繹最強社畜蹺班現場",
+    imageUrl: "/memes/black-cat-balloon-escape.jpg",
+    sfxBadge: "急件飛走!",
+    accentColor: "cyan",
+    category: "脆上熱梗",
+    era: "熱騰騰新梗",
+    origin:
+      "出自 2026 年 12 月 5 日高雄夢時代時代大道「第 19 屆 OPEN! 大氣球遊行」。現場受港區強陣風吹襲，手捧包裹的巨型黑貓（庫樂貓）氣球掙脫繩索、一邊旋轉一邊直衝雲霄，被現場民眾拍下上傳 Threads 後瞬間爆紅，也被網友封為繼當年 OPEN 將「愛的破醬」後最新一代氣球叛逃傳奇。",
+    oneLiner: "就算被強風吹到外太空，手上的包裹依然抱緊緊——這就是台灣打工人的最後倔強。",
+    explanation:
+      "這段「黑貓抱著包裹飛走」的現場影片在 2026 年 12 月初洗版台灣 Threads 與各大社群，笑點在於氣球掙脫束縛後完全沒有鬆開懷裡的紙箱，宛如趕著送急件的敬業快遞員，又像下班鐘響一秒準時閃人的社畜。網友瘋狂接龍吐槽「黑貓宅急便急件空運直送」、「不想上班先飛走一步」、「飛去給 OPEN 將送包裹了」，既致敬多年前 OPEN 將飛走的經典回憶，也成為年底最應景的「溜之大吉／趕急件」反應神圖。",
+    usageScenarios: [
+      "下班時間一到準時關電腦閃人，在同事群組宣告「急件先飛，明天見」。",
+      "臨時接到超急專案或網購包裹顯示已出貨，自嘲像黑貓一樣光速起飛。",
+      "遇到超尷尬話題或不想接的鍋，直接貼圖暗示「風太大，我先飄走一步」。",
+    ],
+    exampleDialogue: {
+      speakerA: "欸六點零一分而已，你剛剛不是還坐在位子上，怎麼一轉眼人就不見了？",
+      speakerB: "［貼出此圖］不好意思，港區風太大，我抱著急件先飛走一步啦！",
+    },
+    tags: ["黑貓氣球飛走", "黑貓宅急便", "急件先飛", "脆上熱梗", "Threads", "高雄大氣球遊行", "不想上班", "迷因貓狗"],
+    relatedIds: ["awning-quilt", "popcat", "monday-this-is-me"],
+    votes: { stillFunny: 238, outdated: 2 },
+    copies: 690,
+    createdAt: "2026-12-06T22:47:00+08:00",
+    authorCredit: "梗王大百科編輯部每日整理",
+  },
+  {
     id: "duck-bu-bi",
     issueNumber: "#026",
     title: "Duck 不必（大可不必）",
