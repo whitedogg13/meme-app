@@ -10,6 +10,39 @@ import type { MemeEntry } from "@/types/meme";
  */
 export const MEMES: MemeEntry[] = [
   {
+    id: "swole-doge-vs-cheems",
+    issueNumber: "#028",
+    title: "大肌肌柴犬 vs. 委屈小柴",
+    originalName: "Swole Doge vs. Cheems",
+    caption: "理想中的我 vs. 現實中的我 💪🐕😭",
+    subtitle: "橫掃全球的跨世代最強反差對比模板：威風肌肉柴對決淚眼小柴犬",
+    imageUrl: "/memes/swole-doge-vs-cheems.jpg",
+    sfxBadge: "太難了!",
+    accentColor: "red",
+    category: "世界經典梗",
+    era: "經典永流傳",
+    origin:
+      "2020 年 5 月在 Reddit 爆紅的經典對比模板，集結兩隻網路傳奇柴犬：左邊是日本神犬 Kabosu（Doge 本尊）被網友 P 上健美猛男肌肉而成的「Swole Doge」；右邊則是香港網紅柴犬 Balltze（Cheems）2017 年因愛吃起司漢堡、坐姿呆萌委屈走紅的經典照片。",
+    oneLiner: "左邊氣場全開無所不能，右邊縮成一團淚眼汪汪，一張圖講完所有「以前 vs. 現在」的慘烈落差。",
+    explanation:
+      "這組雙柴犬對比圖之所以在台灣 PTT、Threads、IG 與 Discord 長紅不墜，是因為它把「極致硬派」與「極度脆弱」的視覺反差拉到滿分。台灣網友超愛用它來玩各種世代與生活自嘲，像是「阿公阿嬤 25 歲買房養三胎（肌肉柴）vs. 25 歲連手搖飲加珍珠都要猶豫的我（委屈小柴）」，或是「面試時自信滿滿的我 vs. 入職第一天看懂系統後的我」。右邊的小柴 Cheems 也常被單獨剪下來配上「我太難了」當作社畜求拍拍神圖。",
+    usageScenarios: [
+      "對比「禮拜五下班前雄心壯志列滿週末計畫（肌肉柴）」與「禮拜天晚上整天躺床滑手機（委屈小柴）」。",
+      "吐槽「以前熬夜打電動隔天照樣早八」跟「現在十一點沒睡隔天直接靈魂出竅」的體力落差。",
+      "在群組分享剛發薪水時的豪氣干雲，對比月中看銀行餘額時的委屈落淚。",
+    ],
+    exampleDialogue: {
+      speakerA: "你不是說這個週末要把書讀完、去健身房再把房間大掃除一遍嗎？",
+      speakerB: "［貼出此圖］計畫時的我是左邊那隻，現在星期天晚上十點的我是右邊這隻。",
+    },
+    tags: ["Swole Doge vs. Cheems", "肌肉柴犬", "委屈小柴", "Cheems", "Doge", "世界經典梗", "迷因貓狗", "對比", "我太難了"],
+    relatedIds: ["woman-yelling-at-a-cat", "distracted-boyfriend", "wo-jiu-lan"],
+    votes: { stillFunny: 472, outdated: 15 },
+    copies: 1590,
+    createdAt: "2026-12-07T06:44:00+08:00",
+    authorCredit: "梗王大百科編輯部每日整理",
+  },
+  {
     id: "black-cat-balloon-escape",
     issueNumber: "#027",
     title: "黑貓氣球飛走（急件先飛）",
