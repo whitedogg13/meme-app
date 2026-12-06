@@ -10,6 +10,38 @@ import type { MemeEntry } from "@/types/meme";
  */
 export const MEMES: MemeEntry[] = [
   {
+    id: "duck-bu-bi",
+    issueNumber: "#026",
+    title: "Duck 不必（大可不必）",
+    caption: "這種事真的 Duck 不必 🦆✋",
+    subtitle: "台灣人最愛的跨語言諧音拒絕梗，一隻淡定鴨直接擋掉所有過度反應",
+    imageUrl: "/memes/duck-bu-bi.jpg",
+    sfxBadge: "不必喔!",
+    accentColor: "yellow",
+    category: "諧音與反諷",
+    era: "經典永流傳",
+    origin:
+      "取自中文成語「大可不必」的諧音「Duck 不必」，2019 年底最初源自直播口誤梗，2021 年台灣記者會一句「大可不必」經網友二次創作成「粗暴言論 Duck 不必」搭配淡定小鴨圖片後在 PTT、Dcard 與臉書迷因圈全面爆紅，迅速脫離原本語境成為日常萬用吐槽語。",
+    oneLiner: "當對方突然過度認真、浮誇吹捧或情緒暴走時，請出一隻鴨子淡定踩煞車。",
+    explanation:
+      "「Duck 不必」完美命中台灣網友對諧音梗的熱愛：把正經八百的「大可不必」換成英文單字 Duck，再配上擺手拒絕、戴墨鏡斜眼看的鴨子插畫，殺傷力瞬間變成呆萌反差幽默。無論是朋友在群組發起「半夜去跑山看日出」的荒唐提議、同事把小事講得像世界末日，還是網購商品硬要湊免運買一堆廢物，只要甩出一張 Duck 不必，就能既不失禮貌又精準表達「真的沒必要做到這個程度」。",
+    usageScenarios: [
+      "朋友興致勃勃提議「買香菜芋頭披薩來慶祝」或各種奇葩挑戰時光速勸退。",
+      "看到有人為了雞毛蒜皮的小事寫千字文激動筆戰，貼圖提醒冷靜一下。",
+      "月底為了湊 99 元免運差點下單根本用不到的東西，發給自己當理智煞車。",
+    ],
+    exampleDialogue: {
+      speakerA: "欸都凌晨一點了，要不要順便從台北騎機車殺去嘉義喝牛肉湯當早餐？",
+      speakerB: "［貼出此圖］兄弟，這種熱血真的 Duck 不必，我先睡了。",
+    },
+    tags: ["Duck不必", "大可不必", "諧音梗", "諧音與反諷", "鴨子", "拒絕神器", "聊天支援", "吐槽"],
+    relatedIds: ["please-no", "pitiful-na", "arm-workout-advice"],
+    votes: { stillFunny: 405, outdated: 26 },
+    copies: 1310,
+    createdAt: "2026-12-06T09:03:00+08:00",
+    authorCredit: "梗王大百科編輯部每日整理",
+  },
+  {
     id: "popcat",
     issueNumber: "#025",
     title: "Popcat（啵啵貓）",
